@@ -1,0 +1,46 @@
+{
+    "name": "brewiosity-site",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "eslint . --ext .ts,.tsx,.mdx",
+        "format": "prettier --write .",
+        "test": "vitest run",
+        "test:watch": "vitest"
+    },
+    "dependencies": {
+        "@mdx-js/react": "^3.1.0",
+        "@next/mdx": "14.2.5",
+        "gray-matter": "4.0.3",
+        "lucide-react": "0.469.0",
+        "next": "14.2.5",
+        "next-themes": "0.2.1",
+        "react": "18.3.1",
+        "react-dom": "18.3.1",
+        "recharts": "2.12.7",
+        "remark-frontmatter": "^5.0.0",
+        "remark-gfm": "4.0.0",
+        "remark-mdx-frontmatter": "^5.2.0",
+        "zod": "3.23.8"
+    },
+    "devDependencies": {
+        "@mdx-js/loader": "^3.1.0",
+        "@types/node": "20.14.12",
+        "@types/react": "18.3.5",
+        "@types/react-dom": "18.3.0",
+        "@typescript-eslint/eslint-plugin": "7.18.0",
+        "@typescript-eslint/parser": "7.18.0",
+        "autoprefixer": "10.4.19",
+        "eslint": "8.57.0",
+        "eslint-config-next": "14.2.5",
+        "postcss": "8.4.41",
+        "prettier": "3.3.3",
+        "tailwindcss": "3.4.10",
+        "typescript": "5.5.4",
+        "vitest": "1.6.0"
+    }
+}
